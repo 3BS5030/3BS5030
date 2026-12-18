@@ -30,8 +30,8 @@ Computer Science graduate from Helwan University. Trained as a SOC Tier 1 analys
   <tr>
     <td valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=3BS5030&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;theme=github_dark" />
-        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=3BS5030&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;theme=default" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=3BS5030&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=stars,issues&amp;theme=github_dark" />
+        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=3BS5030&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=stars,issues&amp;theme=default" />
       </picture>
     </td>
     <td valign="top">
